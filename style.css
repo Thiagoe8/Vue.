@@ -1,0 +1,99 @@
+body{
+    background-color: rgb(10, 39, 121);
+}
+
+#tiyo{
+    background-color: rgb(29, 156, 160);
+    width: 300vh;
+    font-size: 5vh;
+    
+    
+
+}
+
+header {
+    background-color: rgb(27, 124, 214);
+    text-align: center;
+}
+.img {
+    display: flex;
+}
+#framework {
+    width: 100vh;
+    font-size: 5vh;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 60vh;
+}
+img {
+    width: 500px;
+    height: auto;
+    margin-left: 350px;
+    margin-top: 25px;
+  }
+#imgframe {
+    text-align: center;
+    margin-top: 25px;
+}
+
+  
+  img {
+    width: 500px;
+    height: auto;
+  }
+  
+  #imgframe {
+    width: 20vh;
+  }
+#definicion{
+    width: 160vh;
+    font-size: 4vh;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 40vh;
+
+    
+}
+#container {
+    display: flex;
+    gap: 10vh;
+}
+#parrafo{
+    width: 120vh;
+    margin-left: 50vh;
+}
+#uso{
+    width: 100vh;
+    font-size: 5vh;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 60vh;
+}
+#funcion{
+    width: 100vh;
+    font-size: 5vh;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 60vh;
+}
+.componente{
+    font-size: 5vh;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 80vh;
+}
+
+#columna1 {
+    flex: 1;
+    background-color: green;
+    margin: 10px;
+    padding: 20px;
+}
+#columna2 {
+    flex: 5;
+    background-color: red;
+    margin: 30px;
+    padding: 10px;
+}
+
+#apli {
+    width: 120vh;
+    font-size: 4vh;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 50vh;
+}
